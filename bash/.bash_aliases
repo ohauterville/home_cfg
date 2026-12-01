@@ -1,7 +1,7 @@
 #Display all this file
 alias aliases="grep -v '^#' ~/.bash_aliases | grep -v '^$'"
 #CD
-alias ws="cd ~/ws/gitlab_xlim/remix_ws"
+alias app_ws="cd ~/ws/gitlab_xlim/remix_ws"
 alias wspro="cd ~/ws/gitlab_xlim"
 alias wsper="cd ~/ws/github_perso"
 alias lgit="lazygit"
@@ -25,3 +25,4 @@ fi
 alias rlog="lnav ~/.ros/log/latest/"
 # nvim
 alias nv="nvim"
+alias kl="app_ws && appr bs.sif"
